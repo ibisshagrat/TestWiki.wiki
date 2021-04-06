@@ -25,6 +25,6 @@ Prácticas en [Markdown][md].
 
 ### citas:
 
->Once the brightest star in the Imperium and always first among his primarch brothers
+>Once the brightest star in the Imperium and always first among his brothers...
 
 [md]: <https://es.wikipedia.org/wiki/Markdown>
