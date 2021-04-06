@@ -34,5 +34,19 @@ Prácticas en [Markdown][md].
 |Lunes|ECMA|
 |Martes|Java|
 
+### Comentario, que no se ve
+
+<!--- Comentario --->
+
+### Formatos básicos:
+
+|Estilo|Resultado|
+|---|---|
+|Negrita|**texto**|
+|Cursiva|_texto_|
+|Tachado|~~texto~~|
+|CurNeg|**_texto_**|
+
+
 [md]: <https://es.wikipedia.org/wiki/Markdown>
 
