@@ -30,7 +30,7 @@ Prácticas en [Markdown][md].
 ### Tablas
 
 | Dia | Examen |
-|---|---|
+|---:|:---:|
 |Lunes|ECMA|
 |Martes|Java|
 
