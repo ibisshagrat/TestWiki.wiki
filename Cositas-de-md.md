@@ -50,7 +50,7 @@ Prácticas en [Markdown][md].
 
 ### Imágenes
 
-![](https://picsum.photos/200/300)
+![Imagen](https://picsum.photos/200/300)
 
 [md]: <https://es.wikipedia.org/wiki/Markdown>
 
