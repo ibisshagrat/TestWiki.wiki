@@ -52,7 +52,7 @@ Prácticas en [Markdown][md].
 
 ![Imagen](https://picsum.photos/1000/1200)
 
-<img src="https://picsum.photos/1000/1200" width: 500px height: 600px>
+<img src="https://picsum.photos/1000/1200" width: "500px" height: "600px">
 
 [md]: <https://es.wikipedia.org/wiki/Markdown>
 
