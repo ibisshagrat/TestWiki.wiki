@@ -48,6 +48,9 @@ Prácticas en [Markdown][md].
 |CurNeg|**_texto_**|
 |NegCur|***texto***|
 
+### Imágenes
+
+![](https://picsum.photos/200/300)
 
 [md]: <https://es.wikipedia.org/wiki/Markdown>
 
