@@ -46,6 +46,7 @@ Prácticas en [Markdown][md].
 |Cursiva|_texto_|
 |Tachado|~~texto~~|
 |CurNeg|**_texto_**|
+|NegCur|***texto***|
 
 
 [md]: <https://es.wikipedia.org/wiki/Markdown>
