@@ -27,4 +27,12 @@ Prácticas en [Markdown][md].
 
 >Once the brightest star in the Imperium and always first among his brothers...
 
+### Tablas
+
+| Dia | Examen |
+|---|---|
+|Lunes|ECMA|
+|Martes|Java|
+
 [md]: <https://es.wikipedia.org/wiki/Markdown>
+
